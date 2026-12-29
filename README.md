@@ -40,6 +40,9 @@ and choose and set the workout modes, without reaching for the Voltra's screen o
 
 Custom Curves is not supported: the knob shows its name, and can load and unload.
 
+Assist is not shown yet: when the Voltra lowers the weight to help you finish a rep, the knob
+keeps showing the weight you set. Go by the Voltra's own screen. Support is planned.
+
 ## Safety
 
 The knob can put weight on the cable from across the room.
