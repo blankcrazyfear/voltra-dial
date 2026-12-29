@@ -66,8 +66,8 @@ The knob can put weight on the cable from across the room.
 
 - A Beyond Power **Voltra I**. Tested against current firmware, which allows up to 250 lb.
 - A **Waveshare ESP32-S3-Knob-Touch-LCD-1.8**.
-- A USB-C data cable, and a computer with [PlatformIO](https://platformio.org/) (the
-  VS Code extension, or the `pio` command line).
+- A USB-C data cable, and a computer with Chrome or Edge (or with
+  [PlatformIO](https://platformio.org/), to build it yourself)
 - Optional: a 3D-printed [magnetic backplate](#magnetic-backplate-optional) and three
   20 × 10 × 3 mm magnets.
 
@@ -96,14 +96,21 @@ so they stay reachable with the plate fitted.
 
 ## Installing
 
+**From the browser (easiest).** Open
+**[blankcrazyfear.github.io/voltra-dial](https://blankcrazyfear.github.io/voltra-dial/)** in Chrome or
+Edge on a computer, plug the knob in over USB-C and press Install. There is nothing else to download.
+To update later, do the same and leave "Erase device" unticked: the knob keeps its settings.
+
+> **Which way round the USB-C plug goes matters.** The board has two chips, and the side the
+> plug is on decides which one the computer sees. This program goes on the main one, the
+> ESP32-S3: an Espressif USB device (VID:PID `303A:1001`), on a Mac `/dev/cu.usbmodem…`. If
+> you see a CH340 serial port instead (`/dev/cu.usbserial…`), pull the plug out, turn it
+> over and put it back in.
+
+**Building it yourself.** Needs [PlatformIO](https://platformio.org/install/cli).
+
 1. Clone this repository and open a terminal in it.
 2. Connect the knob over USB-C.
-
-   > **Which way round the USB-C plug goes matters.** The board has two chips, and the side the
-   > plug is on decides which one the computer sees. This program goes on the main one, the
-   > ESP32-S3: an Espressif USB device (VID:PID `303A:1001`), on a Mac `/dev/cu.usbmodem…`. If
-   > you see a CH340 serial port instead (`/dev/cu.usbserial…`), pull the plug out, turn it
-   > over and put it back in.
 3. Build and flash:
 
    ```bash
