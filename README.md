@@ -348,6 +348,9 @@ This is a modified version of
 [kirby6365/voltra_remote](https://github.com/kirby6365/voltra_remote), which the firmware,
 the protocol notes and the backplate come from.
 
+Designed and tested on a real Voltra I by blankcrazyfear, with the code written together with
+Claude, Anthropic's AI assistant.
+
 The protocol work builds on community reverse-engineering by
 [dylanmaniatakes/Beyond-Power-HomeAssistant](https://github.com/dylanmaniatakes/Beyond-Power-HomeAssistant),
 [dylanmaniatakes/Beyond-Power-Voltra-Android](https://github.com/dylanmaniatakes/Beyond-Power-Voltra-Android)
