@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Voltra Dial</title>
+<meta name="description" content="Install Voltra Dial on a Waveshare ESP32-S3 knob from your browser.">
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b0f17; color: #e5e7eb; font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.2; }
+  h2 { margin: 40px 0 8px; font-size: 21px; }
+  p, li { color: #cbd5e1; }
+  li { margin: 8px 0; }
+  a { color: #c6fe28; }
+  code { background: #1f2937; padding: 1px 6px; border-radius: 5px; font-size: .92em; }
+  .note { border-left: 4px solid #c6fe28; background: #111827; padding: 12px 18px; border-radius: 0 10px 10px 0; }
+  .note p { margin: 0; }
+  .go { margin: 28px 0 8px; }
+  button { background: #c6fe28; color: #0b0f17; border: 0; border-radius: 999px; padding: 15px 34px;
+           font: 700 18px system-ui, sans-serif; cursor: pointer; }
+  button:hover { background: #d6ff5c; }
+  button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .no { display: block; border: 1px solid #f59e0b; border-radius: 10px; padding: 12px 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Install Voltra Dial</h1>
+  <p>A Bluetooth dial for the Beyond Power Voltra I, on the
+     <a href="https://www.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8">Waveshare ESP32-S3-Knob-Touch-LCD-1.8</a>.
+     Unofficial: not made or endorsed by Beyond Power.
+     <a href="https://github.com/blankcrazyfear/voltra-dial">What it does, and the source code</a></p>
+
+  <h2>Before you start</h2>
+  <ul>
+    <li>Use <b>Chrome or Edge on a computer</b>. Safari, phones and tablets cannot do this.</li>
+    <li>Use a USB-C cable that carries data, not only power.</li>
+    <li>This replaces the program that is on the knob now. If you may want it back, make a copy first.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Switch the knob on and plug it into the computer.</li>
+    <li>Press Install and choose <b>USB JTAG/serial debug unit</b> in the list.</li>
+    <li>Follow the steps. For an update leave "Erase device" unticked to keep the knob's settings.</li>
+    <li>If the screen stays dark afterwards, unplug the knob and switch it off and on.</li>
+  </ol>
+
+  <div class="note"><p><b>Not in the list, or the wrong chip?</b> Pull the USB-C plug out, turn it over and
+    put it back in. The knob has two chips, and the side the plug is on decides which one the computer
+    sees. An entry with <code>CH340</code> or <code>USB Serial</code> in its name is the wrong one.</p></div>
+
+  <div class="go">
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate">Install</button>
+      <span slot="unsupported" class="no">This browser cannot install it. Open this page in Chrome or Edge on a computer.</span>
+      <span slot="not-allowed" class="no">Open this page over https to install.</span>
+    </esp-web-install-button>
+  </div>
+
+  <h2>Then</h2>
+  <p>Switch the Voltra on and tap it in the knob's list. The knob can put weight on the cable from across
+     the room: read <a href="https://github.com/blankcrazyfear/voltra-dial#safety">Safety</a> first and
+     start with a small weight.</p>
+  <p>Trouble? See <a href="https://github.com/blankcrazyfear/voltra-dial#troubleshooting">Troubleshooting</a>
+     or <a href="https://github.com/blankcrazyfear/voltra-dial/issues">open an issue</a>.</p>
+</main>
+</body>
+</html>
