@@ -1,5 +1,7 @@
 # Voltra Dial
 
+<img src="docs/photos/voltra-dial.jpg" width="640" alt="The knob on a small stand next to a Voltra I, both showing 10.0 kg">
+
 A dedicated Bluetooth remote for the **Beyond Power Voltra I**, built on the
 [Waveshare ESP32-S3-Knob-Touch-LCD-1.8](https://www.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8):
 a round touchscreen with a rotary knob and haptics. Set the weight, load and unload,
@@ -38,6 +40,8 @@ and choose and set the workout modes, without reaching for the Voltra's screen o
 - **Easy on the battery.** The screen dims after 15 seconds without use and turns off after
   2 minutes (never while connected with weight loaded). A touch, the knob or the cable wakes it.
 
+<img src="docs/photos/set-screen.jpg" width="420" alt="The set screen: 10.0 kg, set 2, 3 reps">
+
 Custom Curves is not supported: the knob shows its name, and can load and unload.
 
 Assist is not shown yet: when the Voltra lowers the weight to help you finish a rep, the knob
@@ -71,10 +75,26 @@ The knob can put weight on the cable from across the room.
 - A **Waveshare ESP32-S3-Knob-Touch-LCD-1.8**.
 - A USB-C data cable, and a computer with Chrome or Edge (or with
   [PlatformIO](https://platformio.org/), to build it yourself)
-- Optional: a 3D-printed [magnetic backplate](#magnetic-backplate-optional) and three
-  20 × 10 × 3 mm magnets.
+- Optional, to [mount it with magnets](#mounting-it-with-magnets-optional): a steel disc for phone
+  holders and a magnetic phone stand, or a 3D-printed backplate and three 20 × 10 × 3 mm magnets.
 
-## Magnetic backplate (optional)
+## Mounting it with magnets (optional)
+
+**The easy way, no printing.** Stick a thin steel disc, the kind sold for magnetic phone holders,
+to the back of the knob. It then holds on a MagSafe-style phone stand, on any other holder with a
+magnet in it, or on a plain magnet.
+
+The stand in the photos has a magnet on both sides, so it also sticks to a steel rack, folded flat
+or with the arm out.
+
+| | |
+|---|---|
+| ![The back of the knob with a round steel disc on it, next to a folded magnetic phone stand](docs/photos/mount-parts.jpg) | ![The knob next to the open magnetic phone stand](docs/photos/mount-stand.jpg) |
+| The steel disc on the knob, and the stand folded | The stand open |
+| ![The knob on the upright of a rack, the stand folded flat](docs/photos/mount-rack.jpg) | ![The knob held away from the upright of a rack by the arm of the stand](docs/photos/mount-rack-arm.jpg) |
+| On a rack, folded flat | On a rack, with the arm out |
+
+### Printed backplate
 
 `backplate/` holds a backplate that adds magnets to the back of the knob, so it can be
 stuck to a steel surface or a matching magnet:
